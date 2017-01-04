@@ -1,0 +1,1 @@
+https://github.com/eginez/calvin (non jvm package management)
